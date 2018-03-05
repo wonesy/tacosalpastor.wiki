@@ -1,0 +1,31 @@
+# Development Setup Guide
+
+This will walk you through how to setup your environment in order to contribute
+
+## Git Repo
+
+Clone the git repo
+
+`git clone git@github.com:wonesy/tacosalpastor.git`
+
+If you don't have access, request to be a collaborator
+
+## Environment Setup
+
+### Linux and MacOSX
+
+After cloning the repo, there is a bash script that installs all necessary packages. Some of the MySQL installation process doesn’t work too well on macs. If you run into errors, open this file and run steps manually
+
+`./install-dependencies.bash`
+
+### Windows
+
+* Install python3.6 [[link](https://www.python.org/downloads/)]
+* Install mysql [[link](https://dev.mysql.com/downloads/installer/)]
+* Install virtualenv, django, mysqlclient
+
+pip install virtualenvwrapper-win
+mkvirtualenv alpastor
+workon alpastor
+pip install django
+pip install mysqlclient
