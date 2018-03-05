@@ -26,12 +26,15 @@ Download the "**secrets.env**" file from the google drive. Place it in the same 
 * Install mysql [[link](https://dev.mysql.com/downloads/installer/)]
 * Install virtualenv, django, mysqlclient
 
+
+```bash
 pip install virtualenvwrapper-win
-
 mkvirtualenv alpastor
-
 workon alpastor
-
 pip install django
-
 pip install mysqlclient
+```
+
+* Install PyCharm [[link](https://www.jetbrains.com/pycharm/download/#section=windows)]
+
+I think when you load the project (assuming you’ve already cloned it via git), the settings that will come along with it via the .idea directory. I assume this works on windows, but I haven’t tried it. If not, there is additional setup required
