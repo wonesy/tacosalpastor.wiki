@@ -39,3 +39,25 @@ urlpatterns = [
 ```
 
 Now people will be able to see this when they access <servername>/newview
+
+## Adding a new database table
+
+Django uses a structure called Models that abstracts away the database, including even SQL queries. To add a new table, add a new class that inherits from models.Model
+
+### Add a new model
+
+```python
+# Add this to epita/models.py
+class NewTable(models.Model):
+    integer_field = models.IntegerField()
+    string_field = models.CharField(max_length=100)
+    boolean_field = models.BooleanField()
+    fk_field = models.ForeignKey(Student, on_delete=models.CASCADE) # FK to Student table
+```
+
+### Update database
+
+```bash
+python manage.py makemigrations
+python manage.py migrate
+```
