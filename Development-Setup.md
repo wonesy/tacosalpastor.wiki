@@ -16,6 +16,8 @@ If you don't have access, request to be a collaborator
 
 After cloning the repo, there is a bash script that installs all necessary packages. Some of the MySQL installation process doesn’t work too well on macs. If you run into errors, open this file and run steps manually
 
+Download the "**secrets.env**" file from the google drive. Place it in the same directory as the below script:
+
 `./install-dependencies.bash`
 
 ### Windows
@@ -25,7 +27,11 @@ After cloning the repo, there is a bash script that installs all necessary packa
 * Install virtualenv, django, mysqlclient
 
 pip install virtualenvwrapper-win
+
 mkvirtualenv alpastor
+
 workon alpastor
+
 pip install django
+
 pip install mysqlclient
