@@ -16,6 +16,18 @@ $ tree -d
     └── templates ………………… ... HTML templates
 ```
 
+## Activate virtual environment
+
+You must activate the virtual environment to work from within it.
+
+### Source the environment setup file
+```bash
+# Activate virtual environment from git repository location
+cd ~/path/to/tacosalpastor
+# then source the file
+source venv/bin/activate
+```
+
 ## Adding a new web page
 
 Adding a new webpage is a two step process:
