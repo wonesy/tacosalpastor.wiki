@@ -25,7 +25,7 @@ You must activate the virtual environment to work from within it.
 # Activate virtual environment from git repository location
 cd ~/path/to/tacosalpastor
 # then source the file
-source venv/bin/activate
+source env-setup.sh
 ```
 
 ## Adding a new web page
